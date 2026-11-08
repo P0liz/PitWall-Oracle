@@ -1,0 +1,29 @@
+{
+  "source": "fia_provisional",
+  "source_url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_provisional_starting_grid.pdf",
+  "fetched_at": "2026-11-08T10:54:25.691057+00:00",
+  "grid": {
+    "nor_lando_norris": 1.0,
+    "ant_kimi_antonelli": 2.0,
+    "law_liam_lawson": 3.0,
+    "hul_nico_h\u00fclkenberg": 4.0,
+    "had_isack_hadjar": 5.0,
+    "bea_oliver_bearman": 6.0,
+    "rus_george_russell": 7.0,
+    "alo_fernando_alonso": 8.0,
+    "alb_alexander_albon": 9.0,
+    "pia_oscar_piastri": 10.0,
+    "none_rafael_camara": 11.0,
+    "lin_arvid_lindblad": 12.0,
+    "sai_carlos_sainz": 13.0,
+    "lec_charles_leclerc": 14.0,
+    "col_franco_colapinto": 15.0,
+    "gas_pierre_gasly": 16.0,
+    "str_lance_stroll": 17.0,
+    "bot_valtteri_bottas": 18.0,
+    "bor_gabriel_bortoleto": 19.0,
+    "ham_lewis_hamilton": 20.0,
+    "ver_max_verstappen": 21.0,
+    "per_sergio_p\u00e9rez": 22.0
+  }
+}
