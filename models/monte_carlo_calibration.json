@@ -81,6 +81,10 @@
       {
         "selected_after_round": 19,
         "sigma_relative": 0.5298517229439325
+      },
+      {
+        "selected_after_round": 20,
+        "sigma_relative": 0.5374328237841476
       }
     ]
   }

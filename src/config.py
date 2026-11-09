@@ -141,7 +141,7 @@ DRIVER_NUMBER_TO_ABBREVIATION_2026 = {
     44: "HAM",  # Lewis Hamilton
     46: "BRO",  # Luke Browning
     50: "HIR",  # Ryo Hirakawa
-    51: "CAM",  # Rafaele Camara
+    51: "CAM",  # Rafael Camara
     55: "SAI",  # Carlos Sainz
     61: "ARO",  # Paul Aron
     62: "MIN",  # Gabriele Mini
