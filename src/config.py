@@ -115,11 +115,11 @@ TEAM_ID_MAPPING = {
 
 # 2026 DriverNumber -> Abbreviation mapping (titolari e terzi/FP1/riserve)
 DRIVER_NUMBER_TO_ABBREVIATION_2026 = {
-    1: "NOR",   # Lando Norris
-    3: "VER",   # Max Verstappen
-    5: "BOR",   # Gabriel Bortoleto
-    6: "HAD",   # Isack Hadjar
-    7: "DOO",   # Jack Doohan
+    1: "NOR",  # Lando Norris
+    3: "VER",  # Max Verstappen
+    5: "BOR",  # Gabriel Bortoleto
+    6: "HAD",  # Isack Hadjar
+    7: "DOO",  # Jack Doohan
     10: "GAS",  # Pierre Gasly
     11: "PER",  # Sergio Perez
     12: "ANT",  # Kimi Antonelli
@@ -141,6 +141,7 @@ DRIVER_NUMBER_TO_ABBREVIATION_2026 = {
     44: "HAM",  # Lewis Hamilton
     46: "BRO",  # Luke Browning
     50: "HIR",  # Ryo Hirakawa
+    51: "CAM",  # Rafaele Camara
     55: "SAI",  # Carlos Sainz
     61: "ARO",  # Paul Aron
     62: "MIN",  # Gabriele Mini
