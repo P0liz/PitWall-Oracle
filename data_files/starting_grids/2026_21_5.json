@@ -1,0 +1,29 @@
+{
+  "source": "fia_provisional",
+  "source_url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_provisional_starting_grid.pdf",
+  "fetched_at": "2026-11-21T13:00:26.401688+00:00",
+  "grid": {
+    "ver_max_verstappen": 1.0,
+    "rus_george_russell": 2.0,
+    "nor_lando_norris": 3.0,
+    "had_isack_hadjar": 4.0,
+    "lin_arvid_lindblad": 5.0,
+    "ant_kimi_antonelli": 6.0,
+    "law_liam_lawson": 7.0,
+    "gas_pierre_gasly": 8.0,
+    "col_franco_colapinto": 9.0,
+    "lec_charles_leclerc": 10.0,
+    "ham_lewis_hamilton": 11.0,
+    "hul_nico_h\u00fclkenberg": 12.0,
+    "bor_gabriel_bortoleto": 13.0,
+    "alb_alexander_albon": 14.0,
+    "cam_rafael_camara": 15.0,
+    "per_sergio_p\u00e9rez": 16.0,
+    "pia_oscar_piastri": 17.0,
+    "alo_fernando_alonso": 18.0,
+    "bot_valtteri_bottas": 19.0,
+    "sai_carlos_sainz": 20.0,
+    "str_lance_stroll": 21.0,
+    "bea_oliver_bearman": 22.0
+  }
+}
