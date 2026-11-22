@@ -10,8 +10,8 @@
   },
   "publication": {
     "type": "live",
-    "generated_at": "2026-11-21T19:00:08.315896Z",
-    "data_cutoff": "2026-11-21T19:00:08.315896Z",
+    "generated_at": "2026-11-22T01:00:16.758727Z",
+    "data_cutoff": "2026-11-22T01:00:16.758727Z",
     "model_artifact": "pitwall_oracle_2026_18.json",
     "dnf_strategy": "logistic",
     "simulations": 10000,
